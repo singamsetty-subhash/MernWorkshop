@@ -1,0 +1,32 @@
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.login-box{
+border:1px solid black;
+padding:20px;
+border-radius:10px;
+width:250px;
+}
+
+input{
+display:block;
+width:200px;
+margin:10px 0;
+padding:5px;
+}
+
+button{
+background:blue;
+color:white;
+border:none;
+padding:8px;
+width:100%;
+}
+
+button:hover{
+background:darkblue;
+}

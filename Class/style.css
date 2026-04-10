@@ -1,0 +1,49 @@
+.box{
+    display:inline-block;
+    width:150px;
+    height: 150px;
+    background:lightblue;
+    margin: 10px;
+
+}
+.container{
+    display: flex;
+    flex-direction:row;
+    justify-content:space-around;
+    align-items: center;
+    height: 100px;
+    flex-wrap: wrap; 
+    background: lightblue;
+}
+.item{
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    background: coral;
+    line-height: 100px;
+}
+.grid-container{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 100px;
+    gap: 10px;
+
+}
+.grid-item{
+    /* height: 100px;
+    width: 100px; */
+    background: rgb(10, 187, 246);
+    color: white;
+    text-align: center;
+    line-height: 100px;
+}
+button{
+    background: blue;
+    color: aliceblue;
+    padding:10px 20px;
+    transition:background 0.5s ease-in-out;
+}
+button:hover{
+    background: red;
+    
+}

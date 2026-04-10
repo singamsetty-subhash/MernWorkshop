@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bulb</title>
+    <link rel="stylesheet" href="light.css"/>
+</head>
+<body>
+    <h1>bulb Dom</h1>
+        <div id="lightbulb"></div>
+        <p id="status">The light is currently off</p>
+        <button id="offBtn">Turn off</button>
+        <button id="onBtn">Turn on</button>
+        <script>
+            //1.select the elements that  you want to work with
+            const lightbulb=document.getElementById('lightbulb');
+            const statusText=document.getElementById('status');
+            const onButton=document.getElementById('onBtn');
+            const offButton=document.getElementById('offBtn');
+            //2 .defines what heppens
+            
+            function turnOn(){
+                //manipulating the elements
+                lightbulb.classList.add('light-on');//add the css class
+                statusText.textContent="The light is currently on"
+            }
+            function turnOff(){
+                lightbulb.classList.remove('light-on');//add the css class
+                statusText.textContent="The light is currently off"
+            }
+            //AddEventListers
+            onButton.addEventListener('click',turnOn)
+            offButton.addEventListener('click',turnOff)
+
+
+        </script>
+</body>
+</html>

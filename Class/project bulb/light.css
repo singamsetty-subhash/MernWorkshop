@@ -1,0 +1,15 @@
+#lightbulb{
+    width:100px;
+    height:100px;
+    border:2px solid black;
+    border-radius: 50%;
+    background-color: #444;
+
+
+}
+/* this css is handled by JS */
+.light-on{
+    background-color: chocolate;
+    box-shadow:  0 0 20px   #f7e15e;
+
+}

@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0d0f14;
+    color: white;
+}
+
+/* Main layout */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT SIDE */
+.left {
+    flex: 1;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.left h1 {
+    font-size: 40px;
+    font-weight: 300;
+}
+
+.left h2 {
+    font-size: 40px;
+    font-weight: 300;
+}
+
+.left span {
+    background: linear-gradient(45deg, orange, pink, purple);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* RIGHT SIDE */
+.right {
+    flex: 1;
+    background-color: #1c1e21;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.right h2 {
+    margin-bottom: 20px;
+}
+
+/* INPUT FIELDS */
+.right input {
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 25px;
+    border: 1px solid #3a3b3c;
+    background-color: transparent;
+    color: white;
+    font-size: 14px;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 25px;
+    border: none;
+    background-color: #2374e1;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background-color: #185abc;
+}
+
+/* FORGOT PASSWORD */
+.forgot {
+    text-align: center;
+    margin: 20px 0;
+    color: #b0b3b8;
+}
+
+/* DIVIDER */
+.divider {
+    height: 1px;
+    background-color: #3a3b3c;
+    margin: 20px 0;
+}
+
+/* FACEBOOK BUTTON */
+.fb-btn {
+    padding: 12px;
+    border-radius: 25px;
+    border: 1px solid #3a3b3c;
+    background: transparent;
+    color: white;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+/* SIGNUP BUTTON */
+.signup-btn {
+    padding: 12px;
+    border-radius: 25px;
+    border: 1px solid #2374e1;
+    background: transparent;
+    color: #2374e1;
+    cursor: pointer;
+}
